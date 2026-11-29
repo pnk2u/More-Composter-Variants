@@ -1,8 +1,10 @@
-<!--publish=false-->
+<!--publish=false--> 
 ### 1.8.5:
 - `26.3`: 
   - Update to <ins>26.3</ins>
     > A _**Poplar** Composter_ will be added later with another update (likely `1.9.0`), this update just adds a new version that is compatible with <ins>26.3</ins>.
+- `26.4`: 
+  - Update to <ins>26.4</ins>
 - Add mod-compatible crafting recipe for _(Vanilla) Composter_
   >   - _(Vanilla) Composters_ can now be crafted using with _Slabs_ of any modded _Wood Type_.
   >   - _More Compatibility Variants_ datapacks are no longer necessary for this mod.
