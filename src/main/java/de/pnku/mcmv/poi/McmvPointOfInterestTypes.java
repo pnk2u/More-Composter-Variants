@@ -6,6 +6,7 @@ import de.pnku.mcmv.init.McmvBlockInit;
 import de.pnku.mcmv.mixin.PoiTypesAccessor;
 import net.minecraft.core.Holder;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.entity.ai.village.poi.PoiType;
 import net.minecraft.world.entity.ai.village.poi.PoiTypes;
 import net.minecraft.world.level.block.Block;
@@ -20,10 +21,12 @@ public class McmvPointOfInterestTypes {
         Map<BlockState, Holder<PoiType>> poiStatesToType = PoiTypesAccessor
                 .getPointOfInterestStatesToType();
 
-        Holder<PoiType> composterEntry = BuiltInRegistries.POINT_OF_INTEREST_TYPE
-                .get(PoiTypes.FARMER).get();
+        ResourceKey<PoiType> farmerKey = PoiTypes.FARMER.unwrapKey().get();
 
-        PoiType farmerPoiType = BuiltInRegistries.POINT_OF_INTEREST_TYPE.getValue(PoiTypes.FARMER);
+        Holder<PoiType> composterEntry = BuiltInRegistries.POINT_OF_INTEREST_TYPE
+                .get(farmerKey).get();
+
+        PoiType farmerPoiType = BuiltInRegistries.POINT_OF_INTEREST_TYPE.getValue(farmerKey);
 
         List<BlockState> composterBlockStates = new ArrayList<BlockState>(farmerPoiType.matchingStates);
 
