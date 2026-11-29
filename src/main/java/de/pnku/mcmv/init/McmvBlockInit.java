@@ -5,7 +5,7 @@ import de.pnku.mcmv.block.MoreComposterBlock;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.world.level.block.Block;
-import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.sounds.BlockSoundSets;
 import net.minecraft.world.level.material.MapColor;
 
 import java.util.ArrayList;
@@ -20,10 +20,10 @@ public class McmvBlockInit {
     public static final MoreComposterBlock DARK_OAK_COMPOSTER = new MoreComposterBlock(MapColor.COLOR_BROWN, "dark_oak");
     public static final MoreComposterBlock PALE_OAK_COMPOSTER = new MoreComposterBlock(MapColor.QUARTZ, "pale_oak");
     public static final MoreComposterBlock MANGROVE_COMPOSTER = new MoreComposterBlock(MapColor.COLOR_RED, "mangrove");
-    public static final MoreComposterBlock CHERRY_COMPOSTER = new MoreComposterBlock(MapColor.TERRACOTTA_WHITE, SoundType.CHERRY_WOOD, "cherry");
-    public static final MoreComposterBlock BAMBOO_COMPOSTER = new MoreComposterBlock(MapColor.COLOR_YELLOW, SoundType.BAMBOO_WOOD, "bamboo");
-    public static final MoreComposterBlock CRIMSON_COMPOSTER = new MoreComposterBlock(MapColor.CRIMSON_STEM, SoundType.NETHER_WOOD, "crimson");
-    public static final MoreComposterBlock WARPED_COMPOSTER = new MoreComposterBlock(MapColor.WARPED_STEM, SoundType.NETHER_WOOD, "warped");
+    public static final MoreComposterBlock CHERRY_COMPOSTER = new MoreComposterBlock(MapColor.TERRACOTTA_WHITE, BlockSoundSets.CHERRY_WOOD, "cherry");
+    public static final MoreComposterBlock BAMBOO_COMPOSTER = new MoreComposterBlock(MapColor.COLOR_YELLOW, BlockSoundSets.BAMBOO_WOOD, "bamboo");
+    public static final MoreComposterBlock CRIMSON_COMPOSTER = new MoreComposterBlock(MapColor.CRIMSON_STEM, BlockSoundSets.NETHER_WOOD, "crimson");
+    public static final MoreComposterBlock WARPED_COMPOSTER = new MoreComposterBlock(MapColor.WARPED_STEM, BlockSoundSets.NETHER_WOOD, "warped");
 
     public static final List<Block> more_composters = new ArrayList<>();
 
