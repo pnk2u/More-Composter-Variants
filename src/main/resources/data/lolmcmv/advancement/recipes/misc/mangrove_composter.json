@@ -25,7 +25,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "lolmcmv:mangrove_composter"
+        "recipes": "lolmcmv:mangrove_composter"
       },
       "trigger": "minecraft:recipe_unlocked"
     }

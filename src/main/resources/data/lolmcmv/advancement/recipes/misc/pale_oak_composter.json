@@ -25,7 +25,7 @@
     },
     "has_the_recipe": {
       "conditions": {
-        "recipe": "lolmcmv:pale_oak_composter"
+        "recipes": "lolmcmv:pale_oak_composter"
       },
       "trigger": "minecraft:recipe_unlocked"
     }
